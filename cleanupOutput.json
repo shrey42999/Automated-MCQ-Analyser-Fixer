@@ -1,82 +1,1324 @@
 {
-    "cleanup_question": [
+    "results": [
         {
-            "factual_and_logical_integrity": {
-                "explanation": "The question accurately differentiates the defining characteristic of generative AI as its ability to create new content, which is a factual distinction from traditional AI systems.",
-                "outcome": "Pass"
-            },
-            "clarity_and_readability": {
-                "explanation": "The language is clear and the question is professionally crafted, allowing for easy comprehension by the reader.",
-                "outcome": "Pass"
-            },
-            "completeness": {
-                "explanation": "The question provides a clear context and task, specifying the domain of automotive software development.",
-                "outcome": "Pass"
-            },
-            "grammar_and_tone": {
-                "explanation": "Grammar is correct and the tone is professional and unbiased.",
-                "outcome": "Pass"
-            },
-            "difficulty_validation": {
-                "explanation": "The difficulty is labeled as medium, which aligns with Bloom's understanding-level cognitive process, requiring differentiation of concepts.",
-                "outcome": "Pass"
-            },
-            "correctness_and_plausibility_of_options": {
-                "explanation": "The correct option is accurate and represents the defining characteristic of generative AI. The distractors are reasonably plausible in related but different aspects of AI technology.",
-                "outcome": "Pass"
-            }
+            "input": [
+                {
+                    "Name": "GenAI: Generative AI vs Traditional AI",
+                    "Description": "Which fundamental capability distinguishes generative AI from traditional AI systems in automotive software development?",
+                    "Correct_Answer": "B",
+                    "Level": "Medium",
+                    "Option_1": "The ability to process large datasets and perform statistical analysis on vehicle performance metrics.",
+                    "Option_2": "The capacity to create new content, code, or solutions based on learned patterns from training data.",
+                    "Option_3": "The capability to execute predefined algorithms for autonomous driving decision-making processes.",
+                    "Option_4": "The functionality to optimize existing processes through iterative machine learning techniques."
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "The premise of the question is factually accurate; generative AI is indeed characterized by its ability to create new content, which differentiates it from traditional AI.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The language used in the question is clear and professional. The question is unambiguous in asking for the distinguishing capability.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides sufficient context for understanding generative AI versus traditional AI in the context of automotive software development.",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "Grammar and tone are appropriate, with inclusive and unbiased language. The multiple-choice format is properly used.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "The difficulty level is accurately labeled as Medium, reflecting the required understanding of AI concepts, aligned with Bloom's Taxonomy lower-level application and analysis.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "Option B is the correct answer as it accurately captures generative AI's distinguishing capability. Distractors are plausible within the scope of AI functionalities but do not match the defining feature of generative AI.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 95,
+            "verdict": "Good to Go"
         },
         {
-            "factual_and_logical_integrity": {
-                "explanation": "The question presents a correct factual representation of generative AI's primary advantage in learning from large datasets to produce intelligent outputs.",
-                "outcome": "Pass"
-            },
-            "clarity_and_readability": {
-                "explanation": "Language is straightforward and clear. The question is easily understandable.",
-                "outcome": "Pass"
-            },
-            "completeness": {
-                "explanation": "The question is complete with a clear task; however, it lacks a detailed context.",
-                "outcome": "Fail"
-            },
-            "grammar_and_tone": {
-                "explanation": "The grammar used is correct and the tone is neutral and inclusive.",
-                "outcome": "Pass"
-            },
-            "difficulty_validation": {
-                "explanation": "Labeled as easy, which is appropriate as the question tests a basic understanding of generative AI's capabilities (Bloom's comprehension level).",
-                "outcome": "Pass"
-            },
-            "correctness_and_plausibility_of_options": {
-                "explanation": "The correct answer is appropriate, and while the distractors are plausible in the context of technology, some options are more general technological advantages rather than generative AI-specific.",
-                "outcome": "Fail"
-            }
+            "input": [
+                {
+                    "Name": "GenAi User: Advantage",
+                    "Description": "What represents the primary advantage that enables generative AI to transform automotive software development?",
+                    "Correct_Answer": "B",
+                    "Level": "Easy",
+                    "Option_1": "Parallel processing capabilities that handle multiple sensor inputs simultaneously in real-time applications",
+                    "Option_2": "The ability to learn from vast amounts of data and generate intelligent responses or solutions",
+                    "Option_3": "Advanced mathematical optimization algorithms that solve complex vehicular routing problems efficiently",
+                    "Option_4": "Distributed computing architectures that scale across multiple automotive electronic control units"
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "The question explores the primary advantage of generative AI in automotive software development and correctly identifies the ability to learn from data as the key factor. The options are factually sound and logically structured.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The language used is clear and professional. The question is unambiguous and easy to understand, focusing directly on the key advantage of generative AI.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides sufficient context by specifying the domain (automotive software development) and the task (identifying the primary advantage of generative AI).",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "The grammar is correct, and the tone is professional and unbiased. The language used is inclusive and appropriate for the subject matter.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "According to Bloom's Taxonomy, the level of understanding required to identify the primary advantage of generative AI from provided options fits the 'remembering' and 'understanding' categories, appropriate for an Easy difficulty.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "Option B is the correct answer and accurately represents the primary advantage. The distractors are plausible within the context of automotive computing but distinguishable from the correct answer.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 90,
+            "verdict": "Good to Go"
         },
         {
-            "factual_and_logical_integrity": {
-                "explanation": "Correct in identifying generative AI's capability to create diverse test scenarios using pattern recognition and generation abilities.",
-                "outcome": "Pass"
-            },
-            "clarity_and_readability": {
-                "explanation": "The text is clear and reads easily, allowing the question to be easily understood.",
-                "outcome": "Pass"
-            },
-            "completeness": {
-                "explanation": "The question provides enough context by specifying its application in the automotive industry, with a clear task.",
-                "outcome": "Pass"
-            },
-            "grammar_and_tone": {
-                "explanation": "Grammar and tone are appropriate, inclusive, and free of errors.",
-                "outcome": "Pass"
-            },
-            "difficulty_validation": {
-                "explanation": "Designated as easy, which is suitable for testing foundational knowledge of AI capabilities (Bloom's understanding level).",
-                "outcome": "Pass"
-            },
-            "correctness_and_plausibility_of_options": {
-                "explanation": "The correct answer is valid, and the distractors, while plausible, do not specifically relate to generative capabilities, making them effectively misleading.",
-                "outcome": "Pass"
-            }
+            "input": [
+                {
+                    "name": "Gen AI: Automotive Test Scenario Variations",
+                    "description": "In the automotive industry, generative AI is increasingly used to accelerate testing by creating multiple variations of test scenarios from a single base case. What enables generative AI to achieve this capability?",
+                    "correct_answer": "D",
+                    "level": "Easy",
+                    "option_1": "The implementation of deterministic algorithms that follow predefined branching logic for scenario generation",
+                    "option_2": "The execution of rule-based systems that systematically modify variables according to preset conditions",
+                    "option_3": "The application of mathematical modeling that calculates all possible permutations of input parameters",
+                    "option_4": "The utilization of pattern recognition combined with creative generation to produce diverse, realistic variations."
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "The description and correct answer choice are factually accurate as generative AI commonly uses pattern recognition and creative generation for creating diverse scenarios.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The question is clear and uses professional language with an unambiguous query and answer choices.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides adequate context, though specifying 'generative AI' technique could enhance understanding for audiences unfamiliar with AI.",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "Grammar is correct, and tone is professional and inclusive.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "Labeled 'Easy', which is justified as the question primarily focuses on factual recall and comprehension based on Bloom's Taxonomy.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "The correct answer is accurate. The other options are plausible distractors but incorrect in the context of generative AI's functions.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 91,
+            "verdict": "Good to Go"
+        },
+        {
+            "input": [
+                {
+                    "Name": "GenAI: AI Problem-Solving",
+                    "Description": "Which aspect of generative AI contributes most to its problem-solving capabilities in automotive engineering?",
+                    "Correct_Answer": "B",
+                    "Level": "Medium",
+                    "Option_1": "The ability to process information sequentially through predefined decision trees and logical pathways.",
+                    "Option_2": "The capacity to identify patterns across datasets and apply insights to generate novel solutions.",
+                    "Option_3": "The functionality to execute parallel computations across distributed electronic control unit networks.",
+                    "Option_4": "The capability to implement feedback loops that continuously optimize performance metrics in real-time."
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "The question and the options are factually accurate, and Option 2 logically fits the context of generative AI's problem-solving capabilities.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The language is clear and the question is phrased professionally, making it easy to understand.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides sufficient context about generative AI in the field of automotive engineering and clearly asks for the most contributing aspect.",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "The grammar is correct, and the tone is professional and unbiased.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "The question is appropriately classified as 'Medium' based on Bloom's Taxonomy, as it requires understanding and applying knowledge of generative AI capabilities.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "Option 2 is the correct answer and accurately describes a key capability of generative AI. Other options are plausible within an engineering context but do not highlight generative AI's core strength.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 98,
+            "verdict": "Good to Go"
+        },
+        {
+            "input": [
+                {
+                    "name": "GenAi User: Communication",
+                    "description": "What makes generative AI effective at bridging communication gaps between technical and non-technical stakeholders?",
+                    "correct_answer": "C",
+                    "level": "Easy",
+                    "option_1": "The ability to automatically translate technical specifications into multiple programming languages for compatibility",
+                    "option_2": "The functionality to create visual representations that replace the need for written communication entirely",
+                    "option_3": "The capacity to generate explanations in natural language that makes complex concepts accessible",
+                    "option_4": "The capability to standardize communications using industry-specific terminology and technical jargon exclusively"
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "The premise is factually accurate. Generative AI can help bridge communication gaps by simplifying complex concepts using natural language, which is correctly addressed in Option 3.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The question is clear, easy to understand, and unambiguous. Options are well-structured.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides sufficient context and clear task instructions related to the capabilities of generative AI in communication.",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "Grammar is correct and the language is professional and inclusive.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "According to Bloom's Taxonomy, the question assesses basic understanding, aligning with an 'Easy' difficulty level.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "Option 3 is accurate. Distractors are plausible but do not fully address the primary question theme of communication enhancement, adding credibility to the correct option.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 87,
+            "verdict": "Good to Go"
+        },
+        {
+            "input": [
+                {
+                    "name": "Gen AI: Understanding Automotive Terminology",
+                    "description": "Generative AI is increasingly applied in the automotive industry for tasks such as test automation, diagnostics, and technical documentation. To be effective, the AI must understand and work with domain-specific terminology such as component names, industry jargon, and technical standards. What enables generative AI to achieve this capability?",
+                    "correct_answer": "B",
+                    "level": "Easy",
+                    "option_1": "The pre-programming of comprehensive automotive dictionaries into the system's knowledge base",
+                    "option_2": "Training on datasets containing automotive technical documentation and industry-specific content.",
+                    "option_3": "The integration with automotive diagnostic tools and real-time vehicle data acquisition systems",
+                    "option_4": "The implementation of rule-based parsing systems that identify terminology through pattern matching"
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "The question is factually accurate and logically consistent. Generative AI understands domain-specific terminology primarily through training on relevant datasets.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The question is clear, professional, and unambiguous in its language.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides sufficient context around the application of generative AI in the automotive industry. The task is clearly described.",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "The grammar is accurate, the tone is neutral, and the language is inclusive and unbiased.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "According to Bloom's Taxonomy, the task requires basic recall of factual information, which aligns with an 'Easy' difficulty level.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "Option 2 is accurate as the correct answer, while the distractors are plausible yet incorrect given the context.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 90,
+            "verdict": "Good to Go"
+        },
+        {
+            "input": [
+                {
+                    "Name": "GenAI: Test Case Generation",
+                    "Description": "You are working on an autonomous vehicle project and need to generate multiple test scenarios for validating lane-keeping algorithms. The existing test cases cover basic highway scenarios, but you need comprehensive coverage including edge cases like construction zones, weather variations, and unusual road markings. How does generative AI help create these comprehensive test cases efficiently?",
+                    "Correct_Answer": "A",
+                    "Level": "Medium",
+                    "Option_1": "Leverages learned patterns from existing driving scenarios to generate diverse, realistic test cases covering edge cases",
+                    "Option_2": "Processes predefined templates and systematically varies individual parameters to create mathematically complete coverage",
+                    "Option_3": "Accesses real-time traffic databases to download and replicate actual driving conditions from global locations",
+                    "Option_4": "Implements rule-based logic to enumerate all possible combinations of road conditions and traffic scenarios"
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "The premise assumes the context of using generative AI in test case creation, which is factually accurate considering current advancements in AI for generating diverse scenarios.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The question is clear and uses professional language. The task is articulated without ambiguity.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides ample context about the current limitations and desired improvements in test scenarios.",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "Grammar is correct, and the tone is formal and unbiased. There is no use of exclusive language.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "The task requires application and analysis, indicating a medium difficulty level in accordance with Bloom's Taxonomy.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "Option 1 accurately describes the correct capability of generative AI. Other options are plausible distractors but distinctly different in approach.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 82,
+            "verdict": "Good to Go"
+        },
+        {
+            "input": [
+                {
+                    "Name": "GenAI User: Documentation process",
+                    "Description": "Your team is tasked with creating user manuals for a new automotive infotainment system. The system has complex features but needs to be explained clearly to end users with varying technical backgrounds. The documentation must be comprehensive yet accessible, covering installation, basic operations, advanced features, and troubleshooting. How can generative AI transform this documentation process?",
+                    "Correct_Answer": "A",
+                    "Level": "Medium",
+                    "Option_1": "Understands system functionality and generates clear, user-friendly explanations adapted to different audience levels",
+                    "Option_2": "Extracts technical specifications from source code and formats them into standardized documentation templates",
+                    "Option_3": "Translates existing documentation into multiple languages without requiring human review or cultural adaptation",
+                    "Option_4": "Creates interactive tutorials by directly interfacing with the infotainment system's user interface components"
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "The question presents a realistic scenario of using generative AI to create user manuals. Option 1, regarding the potential of AI to generate explanations adapted to different audience levels, is plausible and aligned with current AI capabilities.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The language used in the question is clear and appropriately complex for the target audience, making the question easily understandable.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides sufficient context on the task and the requirement for the documentation process with no missing elements.",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "The grammar is correct, and the tone is professional and unbiased, ensuring inclusivity in language.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "The question falls under the 'Applying' and 'Analyzing' categories of Bloom's Taxonomy, making a Medium difficulty level appropriate.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "Option 1 is correct as it accurately reflects a capability of generative AI. Other options, such as automatic translation without human review, are less plausible or feasible with current technology, serving as effective distractors.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 95,
+            "verdict": "Good to Go"
+        },
+        {
+            "input": [
+                {
+                    "name": "Gen AI: Transformer in GPT Architecture",
+                    "description": "What is a \"Transformer\" in the context of GPT architecture and its automotive applications?",
+                    "correct_answer": "B",
+                    "level": "Easy",
+                    "option_1": "A hardware component that converts electrical signals between different automotive electronic control units",
+                    "option_2": "A neural network architecture that uses attention mechanisms to process and understand sequential data.",
+                    "option_3": "A software module that translates code between different automotive programming languages and platforms",
+                    "option_4": "A conversion tool that transforms traditional automotive algorithms into machine learning compatible formats"
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "The description of a 'Transformer' as a neural network architecture that uses attention mechanisms is correct in the context of GPT. There's a misalignment with 'automotive applications,' which isn't the focus of transforming architectures.",
+                        "outcome": "Fail"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The question's language is generally clear, but there is confusion about 'automotive applications,' creating a mixed context.",
+                        "outcome": "Fail"
+                    },
+                    "completeness": {
+                        "explanation": "The question lacks clear context and task instruction, especially with the mention of automotive applications unrelated to the main topic.",
+                        "outcome": "Fail"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "The grammar is proper, but the tone inadvertently introduces confusion with its mixed application context.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "Considering Bloom's Taxonomy, the complexity of understanding transformer architectures is suitable for 'Easy' despite mixed context.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "The options are plausible, but do not align well due to the incorrect blending of context. The correct answer matches the traditional understanding in the AI context.",
+                        "outcome": "Fail"
+                    }
+                }
+            ],
+            "score": 45,
+            "verdict": "Reject"
+        },
+        {
+            "input": [
+                {
+                    "Name": "GenAI: Automotive Documentation",
+                    "Description": "Which fundamental characteristic of GPT models makes them particularly suitable for automotive documentation tasks?",
+                    "Correct_Answer": "A",
+                    "Level": "Medium",
+                    "Option_1": "The capacity to understand context and generate coherent text that maintains consistency across documents",
+                    "Option_2": "The ability to process numerical data from vehicle sensors and generate statistical reports automatically",
+                    "Option_3": "The functionality to interface directly with automotive diagnostic systems and extract real-time information",
+                    "Option_4": "The capability to translate technical specifications into executable code for automotive electronic systems"
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "GPT models are fundamentally characterized by their ability to understand context and generate coherent text, which is indeed applicable to creating consistent automotive documentation.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The question is clear and uses professional language appropriate for the context. The options are distinctly stated.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides adequate context and a clear task of identifying a characteristic of GPT models.",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "The grammar is correct, the tone is professional, and the language is inclusive and unbiased.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "The difficulty level 'Medium' is appropriate as the task requires understanding the general application of GPT models and distinguishing them from non-related functionalities.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "Option 1 is correct and clearly addresses the question. The other options are plausible distractors, each representing functionalities that GPT does not inherently perform.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 95,
+            "verdict": "Good to Go"
+        },
+        {
+            "input": [
+                {
+                    "Name": "GenAi User: Handle",
+                    "Description": "How do GPT models handle the understanding of automotive technical terminology and concepts?",
+                    "Correct_Answer": "D",
+                    "Level": "Easy",
+                    "Option_1": "Through specialized automotive dictionaries that are manually programmed into the model's knowledge base",
+                    "Option_2": "By implementing rule-based parsing systems that identify and categorize automotive-specific language patterns",
+                    "Option_3": "Through direct integration with automotive manufacturer databases and real-time system information",
+                    "Option_4": "By learning patterns and associations from automotive technical content during the training process"
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "The question and options are factually aligned with how GPT models function, particularly with option 4 being the correct answer.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The question is clear and understandable. The language used is direct and avoids unnecessary jargon.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides sufficient context about the topic being ask\u2014GPT models' handling of automotive terminology.",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "Grammar is correct, and the tone is professional and neutral. No biased language detected.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "Based on Bloom's Taxonomy, this question assesses knowledge and understanding, which corresponds to 'Remembering' and 'Understanding', appropriate for an 'Easy' level.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "The correct option (4) is plausible and accurate, while the distractors are feasible but incorrect, adding challenge without bias.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 86,
+            "verdict": "Good to Go"
+        },
+        {
+            "input": [
+                {
+                    "name": "Gen AI: GPT Training Versatility",
+                    "description": "GPT models are increasingly used in the automotive industry for applications such as predictive maintenance, automated documentation, conversational assistants, and test scenario generation.Which aspect of GPT's training process makes it especially versatile for adapting to such varied automotive use cases?",
+                    "correct_answer": "D",
+                    "level": "Medium",
+                    "option_1": "The focus on automotive-specific datasets exclusively during the pre-training phase of model development",
+                    "option_2": "The implementation of specialized algorithms designed specifically for automotive industry requirements",
+                    "option_3": "The integration with automotive simulation environments that provide realistic training scenarios",
+                    "option_4": "The exposure to diverse text sources that include technical, conversational, and instructional content."
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "The description of GPT models' versatility is accurately attributed to the diverse text exposure during training, which is factually sound.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The question is clear and unambiguous, with professional language used effectively.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides sufficient context about GPT models' use in the automotive industry, with a clear task instruction.",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "Grammar is correct and the tone is professional and inclusive.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "The question requires understanding of GPT's training process and its applications, fitting the 'Medium' difficulty level based on Bloom's Taxonomy.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "Option 4 is the correct answer, accurately describing GPT's training versatility. The other options are plausible but incorrect.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 92,
+            "verdict": "Good to Go"
+        },
+        {
+            "input": [
+                {
+                    "name": "GenAI: Automotive Code Generation",
+                    "description": "What makes GPT models effective at code generation tasks in automotive software development?",
+                    "correct_answer": "B",
+                    "level": "Medium",
+                    "option_1": "The pre-programming of comprehensive automotive software libraries and frameworks into the model.",
+                    "option_2": "The learned understanding of programming patterns, syntax, and logic from code examples in training data.",
+                    "option_3": "The direct connection to automotive development environments that provide real-time coding assistance.",
+                    "option_4": "The implementation of compiler-like functionality that ensures generated code meets automotive safety standards."
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "The question and options touch upon the factual capacities of GPT models, where option B correctly highlights the learning derived from training data.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "Language is professional and clear, avoiding ambiguity in the options and the question.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides sufficient context and a clear task, focusing on the attribute of effectiveness in automotive code generation.",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "Grammar is correct, and the tone is professional and unbiased, adhering to inclusive language guidelines.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "The assigned difficulty level of Medium is appropriate, as the question requires an understanding of how GPT models function in a specific domain, which aligns with the application level of Bloom's Taxonomy.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "Option B is correctly identified as the answer, with plausible distractors. However, options involving real-time connections and compiler functionalities (C and D) add misleading specificity.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 92,
+            "verdict": "Good to Go"
+        },
+        {
+            "input": [
+                {
+                    "Name": "GenAI: Language Understanding",
+                    "Description": "Which feature of AI enables it to understand and process human language in automotive applications?",
+                    "Correct_Answer": "A",
+                    "Level": "Easy",
+                    "Option_1": "Natural language processing capabilities that interpret and generate human-readable text",
+                    "Option_2": "Machine learning algorithms that analyze sensor data patterns from vehicle operations",
+                    "Option_3": "Computer vision systems that recognize objects and obstacles in driving environments",
+                    "Option_4": "Predictive analytics that forecast vehicle maintenance needs based on usage patterns"
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "The question correctly associates the task of understanding and processing human language with 'Natural language processing capabilities', which is a factually accurate and logically sound element of AI.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The language used is professional and clear, and the question is easily understood without ambiguity.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides enough context by specifying that it is about AI features applied to human language understanding.",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "Grammar is correct, and the tone is neutral and professional. There is no biased or non-inclusive language present.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "According to Bloom's Taxonomy, this question assesses basic recall of factual knowledge about AI, which justifies it being marked as Easy.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "The correct answer is accurate, and the distractors are plausible but incorrect, requiring knowledge to choose the correct answer; there is no unintentional giveaway.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 95,
+            "verdict": "Good to Go"
+        },
+        {
+            "input": [
+                {
+                    "name": "GenAI: Context and Coherence in Conversations",
+                    "description": "In conversational AI and document processing, one of the critical challenges is ensuring that systems can understand context and maintain coherence across multiple turns of dialogue or sections of text. Which AI feature enables this capability?",
+                    "correct_answer": "B",
+                    "level": "Medium",
+                    "option_1": "Sequential processing that handles automotive data streams in chronological order without memory",
+                    "option_2": "Attention mechanisms that focus on relevant information and maintain contextual understanding.",
+                    "option_3": "Parallel computing that processes multiple automotive subsystem inputs simultaneously",
+                    "option_4": "Batch processing that handles large volumes of automotive data in predetermined chunks"
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "The question is factually accurate and the correct answer (Attention mechanisms) is logically sound in the context of AI maintaining coherence and understanding in conversations.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The language is clear, but the inclusion of repeated mention of 'automotive' might confuse readers as the focus is conversational AI, not automotive data.",
+                        "outcome": "Fail"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides sufficient context and the task is clear - to identify the AI feature that maintains coherence.",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "Grammar is correct, but the tone and context reference automotive multiple times without relevance to the question about AI conversation.",
+                        "outcome": "Fail"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "Based on Bloom's Taxonomy, identifying AI mechanisms like attention mechanisms is appropriately categorized as Medium due to the need for understanding AI concepts.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "The correct option is accurate. However, options referencing 'automotive' data do not appear plausible given the context of conversational AI.",
+                        "outcome": "Fail"
+                    }
+                }
+            ],
+            "score": 50,
+            "verdict": "Reject"
+        },
+        {
+            "input": [
+                {
+                    "name": "GenAI: Handling Diverse Data Types",
+                    "description": "Which feature enables AI to work with different types of data in automotive applications?",
+                    "correct_answer": "D",
+                    "level": "Medium",
+                    "option_1": "Specialized processors designed exclusively for numerical automotive sensor data analysis.",
+                    "option_2": "Network interfaces that communicate with various automotive electronic control units.",
+                    "option_3": "Database connectivity that accesses automotive manufacturer specifications and documentation.",
+                    "option_4": "Multimodal capabilities that process text, code, images, and structured data formats."
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "The question asks specifically about AI features for diverse data types in automotive applications. Multimodal capabilities are indeed designed to handle various data types, which is factually and logically accurate.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The language in both the question and options is clear, concise, and unambiguous. Technical terminology is appropriately used considering the context.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question presents a clear task and provides sufficient context regarding diverse data types in the automotive domain.",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "The grammar is correct across the question and options. The tone is professional and neutral.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "The question is labeled as Medium, which is appropriate as it requires an understanding of multimodal capabilities within AI, aligning with Bloom's comprehension and application levels.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "The correct option explicitly covers multimodal capabilities suitable for handling diverse data types. Other options are plausible but focus on different aspects, making them valid distractors.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 100,
+            "verdict": "Good to Go"
+        },
+        {
+            "input": [
+                {
+                    "Name": "GenAI User: Rapid processing",
+                    "Description": "What AI feature enables rapid processing and response generation in automotive software assistance?",
+                    "Correct_Answer": "B",
+                    "Level": "Easy",
+                    "Option_1": "Distributed computing across multiple automotive electronic control units for load balancing",
+                    "Option_2": "Parallel processing architectures that handle multiple requests and computations simultaneously",
+                    "Option_3": "Direct hardware integration with automotive diagnostic systems for real-time data access",
+                    "Option_4": "Cloud connectivity that accesses remote automotive databases for information retrieval"
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "The question accurately presents a scenario common in automotive software assistance, where rapid processing is facilitated by parallel processing architectures.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The language is clear and understandable, directly asking about AI features in automotive software.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides sufficient context about the role of AI in automotive software assistance and clearly defines the task.",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "Grammar is correct, and the tone is professional and neutral.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "Based on Bloom's Taxonomy, understanding the concept of parallel processing fits within lower-level comprehension, suitable for an 'Easy' classification.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "The correct option is accurate regarding AI features, while the distractors are plausible alternatives related to automotive computing.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 100,
+            "verdict": "Good to Go"
+        },
+        {
+            "input": [
+                {
+                    "Name": "GenAI: Domain Adaptation in Automotive AI",
+                    "Description": "In the automotive industry, AI systems are increasingly required to understand domain-specific terminology and adapt to highly specialized use cases such as diagnostics, compliance, and technical documentation. Which AI feature enables this adaptability to specific automotive domains and terminology?",
+                    "Correct_Answer": "C",
+                    "Level": "Medium",
+                    "Option_1": "Hardcoded automotive dictionaries that provide definitions for industry-specific terms",
+                    "Option_2": "Direct integration with automotive certification databases for compliance verification",
+                    "Option_3": "Fine-tuning capabilities that allow customization for specific domains and use cases.",
+                    "Option_4": "Automated translation services that convert between different automotive engineering languages"
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "The question is factually accurate and logically sound, as fine-tuning is a well-recognized method for adapting AI to specific domains and use cases.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The language is clear, professional, and unambiguous. The question specifies the task and context for the user.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides sufficient context regarding automotive industry requirements for AI, and clear task instructions are evident.",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "Grammar is correct, tone is neutral, and language is inclusive and unbiased.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "The 'Medium' difficulty level is appropriate as identifying fine-tuning involves applying knowledge about AI strategies (Bloom's Application level).",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "The correct answer 'Fine-tuning capabilities' is accurate, and distractors are plausible within the context of AI applications in the automotive industry.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 82,
+            "verdict": "Good to Go"
+        },
+        {
+            "input": [
+                {
+                    "name": "GenAI: QA in Automotive",
+                    "description": "Your automotive team is developing a comprehensive quality assurance system that needs to analyze code, review documentation, generate test cases, and create reports. The system must handle different programming languages, various document formats, technical specifications, and produce outputs in multiple formats. The team needs a solution that can seamlessly work across these diverse data types and maintain consistency. Which AI features would be most beneficial for this multi-faceted quality assurance implementation?",
+                    "correct_answer": "C",
+                    "level": "Medium",
+                    "option_1": "Specialized algorithms designed exclusively for automotive code analysis and documentation processing",
+                    "option_2": "Database integration systems that store and retrieve automotive quality standards for consistent application",
+                    "option_3": "Multimodal processing capabilities that handle diverse data types while maintaining contextual understanding across tasks",
+                    "option_4": "Network communication protocols that coordinate between different automotive development tools and platforms"
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "The premise of needing an AI solution with multimodal processing capabilities to handle diverse data types and maintain contextual understanding is factually accurate and logically sound.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The question is clear and uses professional language without ambiguity.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides sufficient context and is clear in what it asks about the capabilities needed for quality assurance in an automotive context.",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "Grammar is correct, and the tone is appropriate, inclusive, and unbiased.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "Based on Bloom's Taxonomy, the question requires application and understanding, which aligns with a 'Medium' difficulty level as it pushes the examinee to comprehensively assess options for a multifaceted task.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "The correct answer, multimodal processing capabilities, is accurate for the requirements given. Other options are plausible distractors but do not fully meet the requirements presented in the context.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 90,
+            "verdict": "Good to Go"
+        },
+        {
+            "input": [
+                {
+                    "Name": "GenAi User: AI Feature",
+                    "Description": "Your automotive customer service team handles vehicle maintenance inquiries and troubleshooting. They want to implement AI that can recognize patterns in customer complaints about engine noises, battery issues, and tire problems from text messages and voice calls. The AI should identify common issues quickly to suggest solutions, improving response time and customer satisfaction. Current manual processing is slow and inconsistent, leading to delayed resolutions. Which AI feature would be most essential for effectively implementing this pattern identification system?",
+                    "Correct_Answer": "A",
+                    "Level": "Medium",
+                    "Option_1": "Adaptive analysis capabilities that detect recurring themes in customer inputs and suggest appropriate troubleshooting steps",
+                    "Option_2": "High-speed data processing that handles multiple inquiries simultaneously without pattern detection requirements",
+                    "Option_3": "Content generation tools that create standardized response templates for common customer service scenarios",
+                    "Option_4": "Database management systems that organize customer data for easy access and manual pattern searching"
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "The question accurately describes a scenario where AI is needed to recognize and analyze patterns in customer service inquiries, making it factually and logically sound.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The question uses clear and professional language that effectively conveys the task without ambiguity.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides sufficient context regarding the current challenges and the desired AI functionalities, allowing the respondent to make an informed choice.",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "Grammar is correct and the tone is professional, inclusive, and unbiased.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "The cognitive load involves understanding AI capabilities and pattern recognition, fitting into the 'Applying' level of Bloom\u2019s Taxonomy, which corresponds to a Medium difficulty.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "The correct answer (Option 1) is accurate as it directly addresses the pattern recognition task. Other options are plausible but do not focus on pattern detection, making them viable distractors.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 96,
+            "verdict": "Good to Go"
+        },
+        {
+            "input": [
+                {
+                    "name": "GenAI: Risks of AI-Generated Code",
+                    "description": "Automotive engineers increasingly use AI to generate code, propose solutions, and automate documentation. While this accelerates development, it also introduces risks if the AI outputs are taken at face value. Why must automotive engineers exercise caution when using AI-generated code or solutions?",
+                    "correct_answer": "A",
+                    "level": "Medium",
+                    "option_1": "AI systems may generate plausible-sounding but incorrect information, requiring human verification.",
+                    "option_2": "AI systems cannot interface with automotive diagnostic protocols due to security restrictions",
+                    "option_3": "AI systems are unable to process multiple data types simultaneously in automotive applications",
+                    "option_4": "AI systems require specialized hardware that is incompatible with existing automotive electronic systems"
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "The statement about AI potentially generating plausible but incorrect information is factually and logically correct, as AI can produce errors without clear indications of correctness.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The question and answer options are clear and readable, although a small adjustment from 'MED' to 'Medium' could improve consistency in readability.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides sufficient context and clearly communicates the task, leading the respondent to the correct decision-making process.",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "The grammar is correct and the professional tone is maintained. The language is inclusive and unbiased.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "The question applies an understanding of AI capabilities and limitations, making it appropriately categorized at the 'Medium' level on Bloom's Taxonomy.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "The correct option is accurate, while the distractors are plausible yet incorrect, with no overt biases or clues giving away the answer.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 90,
+            "verdict": "Good to Go"
+        },
+        {
+            "input": [
+                {
+                    "name": "GenAI: Automotive Compliance",
+                    "description": "What makes AI challenging to use in automotive regulatory compliance and safety certification processes?",
+                    "correct_answer": "D",
+                    "level": "Medium",
+                    "option_1": "AI systems cannot access automotive compliance databases due to licensing restrictions",
+                    "option_2": "AI systems require manual programming of all automotive safety regulations before they can assist with compliance",
+                    "option_3": "AI systems are limited to processing only numerical data and cannot handle regulatory text documents",
+                    "option_4": "AI systems operate as 'black boxes' making it difficult to understand how they arrive at specific decisions"
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "Option 4 correctly identifies that AI systems operating as 'black boxes' is a significant challenge in automotive compliance, as it limits transparency and understanding of decision-making processes.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The language used in the question and options is clear and unambiguous, making it easy to understand.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides a complete context about AI's challenges in the specified domain, allowing the respondent to make an informed choice.",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "The grammar is correct and the tone is professional. Language is inclusive and unbiased.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "The question requires application and analysis-level thinking (Bloom's Taxonomy), justifying its 'Medium' level classification.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "The correct answer is accurate, and the incorrect options are plausible and relevant to the topic, with no obvious giveaways.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 92,
+            "verdict": "Good to Go"
+        },
+        {
+            "input": [
+                {
+                    "name": "GenAi User: Usefulness",
+                    "description": "How does the knowledge cutoff limitation affect AI's usefulness in rapidly evolving automotive technology fields?",
+                    "correct_answer": "B",
+                    "level": "Easy",
+                    "option_1": "AI systems cannot adapt to different automotive manufacturers' specifications and standards",
+                    "option_2": "AI systems lack awareness of current events and recent developments unless specifically updated",
+                    "option_3": "AI systems are unable to learn from user feedback during automotive software development processes",
+                    "option_4": "AI systems require complete retraining when working with new automotive technologies or protocols"
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "Option 2 accurately describes a limitation of AI due to knowledge cutoff, which affects its ability to stay updated with recent developments.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The question is clearly stated, and the language is professional and unambiguous.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides enough context and clear instructions for the task.",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "The question uses correct grammar and has a neutral and unbiased tone.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "The question involves understanding a basic concept about AI's limitations related to current events, which fits the 'Remembering' level of Bloom's Taxonomy, validating its classification as Easy.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "The correct option is valid, and the distractors are plausible though not the best fit, potentially misleading but still within plausible range.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 82,
+            "verdict": "Good to Go"
+        },
+        {
+            "input": [
+                {
+                    "name": "GenAI: Limits of AI Reliability",
+                    "description": "AI is increasingly used in automotive software engineering to generate code, assist with diagnostics, and streamline development. However, its reliability in generating safe and correct software solutions is limited by certain factors. Which factor most directly limits AI's reliability in this context?",
+                    "correct_answer": "A",
+                    "level": "Medium",
+                    "option_1": "AI systems cannot execute or test the code they generate to verify functionality and correctness.",
+                    "option_2": "AI systems are incompatible with modern automotive development environments and integrated development platforms.",
+                    "option_3": "AI systems can only work with legacy automotive programming languages and cannot adapt to newer technologies.",
+                    "option_4": "AI systems require automotive manufacturers' approval before generating any code related to vehicle systems."
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "AI systems currently lack the capability to execute or test the code they generate, adding limitations in verifying functionality and correctness. This option accurately reflects existing constraints.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The options and question are clearly worded, eliminating potential misunderstanding and ensuring readers can discern the focus of the question.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides sufficient context concerning AI's role in automotive software engineering, with a clear task to identify the limiting factor.",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "The grammar is correct, and the tone is professional and neutral, with inclusive language use.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "The question requires analysis of AI limitations and understanding software development contexts, placing it at a 'Medium' difficulty level according to Bloom's Taxonomy.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "Option A is the correct answer, accurately representing a significant AI limitation. Distractors are plausible but less directly applicable, thus serving their purpose.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 91,
+            "verdict": "Good to Go"
+        },
+        {
+            "input": [
+                {
+                    "name": "GenAI: Constraint in Automotive Projects",
+                    "description": "What constraint affects AI's ability to provide consistent assistance across different automotive projects?",
+                    "correct_answer": "C",
+                    "level": "Medium",
+                    "option_1": "AI systems can only assist with one type of automotive system at a time during development processes",
+                    "option_2": "AI systems are limited to working with specific automotive manufacturers and cannot adapt to different companies",
+                    "option_3": "AI systems lose all previous context and cannot remember information from earlier interactions",
+                    "option_4": "AI systems require different licensing agreements for each automotive application domain they support"
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "The question is factually accurate as AI memory constraints are well-documented and logically sound.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The question is clear, professional, and unambiguous; however, the term 'AI memory constraints' could provide better context.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides sufficient context regarding AI constraints in automotive projects.",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "The grammar is correct, and the tone is appropriate and inclusive.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "The level 'Medium' is suitable as it requires an understanding of AI concepts, consistent with Bloom's Application level.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "The correct option is valid, and distractors are plausible, addressing common misconceptions.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 90,
+            "verdict": "Good to Go"
+        },
+        {
+            "input": [
+                {
+                    "name": "GenAi User: Requirements",
+                    "description": "How do computational resource requirements create limitations for AI deployment in automotive development environments?",
+                    "correct_answer": "A",
+                    "level": "Medium",
+                    "option_1": "AI systems demand significant processing power and memory which may not be available in all development environments.",
+                    "option_2": "AI systems require direct connection to automotive manufacturing facilities to function properly in development contexts.",
+                    "option_3": "AI systems can only operate during specific time periods when automotive networks have sufficient bandwidth.",
+                    "option_4": "AI systems need automotive-grade hardware certification before they can be used in any development activities."
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "The question correctly identifies the computational resource requirements as a limitation in AI deployment in automotive development. Option 1 is factually accurate as AI systems often need significant processing power and memory.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The question and options are clearly stated and unambiguous. The professional tone is maintained throughout.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides sufficient context regarding AI deployment in automotive environments and the potential limitations posed by computational resources.",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "The grammar is correct. The tone is appropriate, professional, and neutral.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "The level 'Medium' is appropriate as it requires application of knowledge about AI limitations, aligning with the Applying level of Bloom's Taxonomy.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "Option 1, which is marked as the correct answer, is accurate. The distractors (Options 2, 3, and 4) are plausible but not correct, as they introduce additional, non-factual requirements.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 95,
+            "verdict": "Good to Go"
+        },
+        {
+            "input": [
+                {
+                    "name": "GenAI: Knowledge Limitations in EV Innovation",
+                    "description": "An automotive engineering team is developing next-generation electric vehicle (EV) technology, focusing on advanced battery management systems and charging protocols. The project relies on recent innovations and standards that have emerged in the past few months. The team wants to use AI for documentation and code support, but some members are concerned about the AI's ability to handle the latest advancements. Which limitation would most significantly impact the AI's effectiveness in this project?",
+                    "correct_answer": "Option_3",
+                    "level": "Medium",
+                    "option_1": "AI systems cannot process the complex algorithms required for advanced electric vehicle battery management",
+                    "option_2": "AI systems are restricted from working with electric vehicle technologies due to intellectual property concerns",
+                    "option_3": "AI systems lack knowledge of recent technological developments and industry standards due to training data cutoffs.",
+                    "option_4": "AI systems cannot handle the mathematical computations involved in battery management and charging protocols"
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "The premise about AI's knowledge limitations due to training data cutoffs is factually accurate. AI systems often do face challenges in handling recent advancements not included in their training data.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The language is clear and the question asks directly about the AI's limitation, making it straightforward to understand.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides adequate context regarding the project and the AI's intended use, thus setting a specific scene.",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "The text uses correct grammar and maintains a professional tone throughout.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "The question is appropriately labeled as Medium based on Bloom's Taxonomy, as it requires analysis and application of knowledge about AI system limitations.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "Correct option (Option_3) correctly identifies the AI limitation, while other options are plausible distractors, representing common misconceptions or exaggerations about AI capabilities.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 95,
+            "verdict": "Good to Go"
+        },
+        {
+            "input": [
+                {
+                    "name": "GenAi: Adaptive Learning Capability",
+                    "description": "Which capability enables agentic AI to modify its strategies and adapt its approach when initial solutions prove ineffective?",
+                    "correct_answer": "A",
+                    "level": "Medium",
+                    "option_1": "The ability to learn from failures and adjust strategies to achieve desired outcomes",
+                    "option_2": "The ability to access backup automotive databases when primary systems are unavailable",
+                    "option_3": "The capability to notify human operators when predefined error conditions occur",
+                    "option_4": "The integration with automotive diagnostic tools that provide alternative solution pathways"
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "The premise accurately describes a key capability of adaptive agentic AI, which involves learning from failures and adjusting strategies. This description is both factually accurate and logically sound.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The question is written in clear, professional, and unambiguous language. The intent of the question is easily understood.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides sufficient context for understanding and clear task instructions. All necessary components for answering the question are present.",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "The grammar is correct, the tone is appropriate, and the language is inclusive and unbiased.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "The difficulty level is marked as Medium, which is appropriate given that it requires understanding and application of concepts related to AI capabilities as per Bloom's Taxonomy.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "The correct option accurately addresses the question and the distractors are plausible, relevant, and do not contain any bias or giveaways.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 82,
+            "verdict": "Good to Go"
+        },
+        {
+            "input": [
+                {
+                    "name": "GenAi: Context Retention in Projects",
+                    "description": "How does agentic AI maintain context across different phases of automotive projects?",
+                    "correct_answer": "C",
+                    "level": "Medium",
+                    "option_1": "By storing all project information exclusively in automotive-specific databases for consistent access",
+                    "option_2": "By integrating with project management systems that maintain centralized documentation",
+                    "option_3": "By tracking project state and carrying forward relevant information between tasks",
+                    "option_4": "By depending on project managers to provide context updates at each development phase"
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "The premise is logically sound as agentic AI's primary function is to track and transfer relevant information between project phases, which aligns with realistic AI capabilities.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The question is clear and unambiguous, using professional language.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides sufficient context by specifying the scope (automotive projects) and the task (maintaining context).",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "The grammar is correct, and the tone is neutral, inclusive, and fits the context of the question.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "The question involves application and understanding of AI functionality in specific scenarios, aligning with 'Apply' or analyze level of Bloom's Taxonomy, appropriate for medium difficulty.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "The correct answer (Option 3) is accurate. Other options are plausible but incorrect, with no clear bias or giveaways.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 90,
+            "verdict": "Good to Go"
+        },
+        {
+            "input": [
+                {
+                    "Name": "GenAi: Tools and Resources Coordination",
+                    "Description": "How does agentic AI coordinate multiple tools and resources in automotive development?",
+                    "Correct_Answer": "B",
+                    "Level": "Medium",
+                    "Option_1": "By assigning specific tools to designated automotive development team members",
+                    "Option_2": "By orchestrating diverse tools and resources strategically to achieve defined objectives",
+                    "Option_3": "By linking all automotive tools to centralized databases for synchronized operation",
+                    "Option_4": "By requiring system administrators to manually configure tool interactions"
+                }
+            ],
+            "cleanup_question": [
+                {
+                    "factual_and_logical_integrity": {
+                        "explanation": "The premise is logically sound and aligns with the typical role of AI in strategic orchestration.",
+                        "outcome": "Pass"
+                    },
+                    "clarity_and_readability": {
+                        "explanation": "The language is clear and unambiguous, using professional terminology.",
+                        "outcome": "Pass"
+                    },
+                    "completeness": {
+                        "explanation": "The question provides adequate context for understanding the role of agentic AI.",
+                        "outcome": "Pass"
+                    },
+                    "grammar_and_tone": {
+                        "explanation": "Grammar is correct, and the tone is appropriate and unbiased.",
+                        "outcome": "Pass"
+                    },
+                    "difficulty_validation": {
+                        "explanation": "The question requires application of knowledge, suitable for 'Medium' level according to Bloom's Taxonomy.",
+                        "outcome": "Pass"
+                    },
+                    "correctness_and_plausibility_of_options": {
+                        "explanation": "The correct answer is accurate and the distractors are plausible, with no bias present.",
+                        "outcome": "Pass"
+                    }
+                }
+            ],
+            "score": 82,
+            "verdict": "Good to Go"
         }
     ]
 }

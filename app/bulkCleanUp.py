@@ -5,7 +5,7 @@ import os
 from datetime import datetime
 
 # Import the prompt from cleanupPrompt.py
-from cleanupScript import prompt
+from cleanupScript2 import prompt
 
 def hit_api(batchPrompt, batchNumber):
     """Sends batch of questions to API and saves the response."""
@@ -75,7 +75,7 @@ def extract_content(response_data):
     return {}
 
 def save_response(response_data):
-    """Appends new batch data to cleanupOutput.json"""
+    """Appends new batch data (input + cleanup_question) to cleanupOutput.json"""
     response_filename = "cleanupOutput.json"
 
     print("Received response data:", response_data)
@@ -84,11 +84,21 @@ def save_response(response_data):
         with open(response_filename, "r") as resp_file:
             existing_data = json.load(resp_file)
     except (FileNotFoundError, json.JSONDecodeError):
-        existing_data = {"cleanup_question": []}
+        existing_data = {"results": []}
 
-    # Ensure response_data is structured correctly
+    # Ensure response_data has expected keys
+    batch_entry = {}
+    if "input" in response_data:
+        batch_entry["input"] = response_data["input"]
     if "cleanup_question" in response_data:
-        existing_data["cleanup_question"].extend(response_data["cleanup_question"])
+        batch_entry["cleanup_question"] = response_data["cleanup_question"]
+    if "score" in response_data:
+        batch_entry["score"] = response_data["score"]
+    if "verdict" in response_data:
+        batch_entry["verdict"] = response_data["verdict"]
+
+    if batch_entry:
+        existing_data["results"].append(batch_entry)
 
     # Write updated data back to file
     with open(response_filename, "w") as resp_file:
@@ -102,11 +112,11 @@ def process_questions(file_path):
         data = json.load(file)
 
     questions = data.get("List of Software-Tech Questions", [])
-    batch_size = 5
+    batch_size = 1
 
     start_time = time.time()
 
-    for i in range(0, 10, batch_size):
+    for i in range(0, 30, batch_size):
         batch = questions[i:i+batch_size]
         print(f"Batch indices: {i} to {min(i + batch_size - 1, len(questions) - 1)}")
         batchNumber = i // batch_size + 1
