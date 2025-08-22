@@ -1,0 +1,40 @@
+{
+    "List of Software-Tech Questions" : [
+    {
+        "Name": "GenAI: Generative AI vs Traditional AI",
+        "Description": "Which fundamental capability distinguishes generative AI from traditional AI systems in automotive software development?",
+        "Correct_Answer": 2,
+        "Level": "MED",
+        "Options": {
+            "Option_1": "The ability to process large datasets and perform statistical analysis on vehicle performance metrics.",
+            "Option_2": "The capacity to create new content, code, or solutions based on learned patterns from training data.",
+            "Option_3": "The capability to execute predefined algorithms for autonomous driving decision-making processes.",
+            "Option_4": "The functionality to optimize existing processes through iterative machine learning techniques."
+        }
+    },
+    {
+        "Name": "GenAi User: Advantage",
+        "Description": "What represents the primary advantage that enables generative AI to transform automotive software development?",
+        "Correct_Answer": 2,
+        "Level": "EAS",
+        "Options": {
+            "Option_1": "Parallel processing capabilities that handle multiple sensor inputs simultaneously in real-time applications",
+            "Option_2": "The ability to learn from vast amounts of data and generate intelligent responses or solutions",
+            "Option_3": "Advanced mathematical optimization algorithms that solve complex vehicular routing problems efficiently",
+            "Option_4": "Distributed computing architectures that scale across multiple automotive electronic control units"
+        }
+    },
+    {
+        "Name": "Gen AI: Automotive Test Scenario Variations",
+        "Description": "In the automotive industry, generative AI is increasingly used to accelerate testing by creating multiple variations of test scenarios from a single base case.What enables generative AI to achieve this capability?",
+        "Correct_Answer": 4,
+        "Level": "EAS",
+        "Options": {
+            "Option_1": "The implementation of deterministic algorithms that follow predefined branching logic for scenario generation",
+            "Option_2": "The execution of rule-based systems that systematically modify variables according to preset conditions",
+            "Option_3": "The application of mathematical modeling that calculates all possible permutations of input parameters",
+            "Option_4": "The utilization of pattern recognition combined with creative generation to produce diverse, realistic variations."
+        }
+    }
+]
+}
